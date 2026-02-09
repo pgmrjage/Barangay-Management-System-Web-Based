@@ -17,21 +17,44 @@
         font-family: Arial, sans-serif;
     }
 
-    /* Navbar container */
-    nav {
+    /* Home Page Container */
+    .home_container{
         display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 15px 40px;
-        background-color: #f8f8f8;
-        border-bottom: 1px solid #ddd;
+        height: 250px;
+        background-color: aquamarine;
     }
+
+    .home_layout{
+        background:#555;
+    }
+
+    /* Navbar container */
+
+    .header_container{
+        display: flex;
+                position: sticky;
+
+        text-align: center;
+        justify-content: center;
+        font-size: 12px;
+    }
+
+    .navbar_container{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #003a6b;
+        border-bottom: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    
 
     /* Logo */
     .logo {
         font-size: 20px;
         font-weight: bold;
-        color: #333;
+        color: #ffffff;
         text-decoration: none;
     }
 
@@ -43,7 +66,7 @@
 
     .nav-links a {
         text-decoration: none;
-        color: #555;
+        color: #ffffff;
         font-size: 16px;
         transition: color 0.3s;
     }
@@ -66,12 +89,13 @@
     line-height: 1.6;
     margin: 0;
     padding: 0;
-    background-color: #f9f9f9;
+    background-color: #ffffff;
     color: #333;
   }
 
   main {
     display: flex;
+    /* flex-direction: column; */
     max-width: 1000px;
     margin: 40px auto;
     gap: 20px;
@@ -124,48 +148,91 @@
 
     <!-- HEADER  -->
     <header>
-        <div class="">
-            <h3>Barangay Mabuhay Portal</h3>
+        <div class="header_container">
+            <h3>Official Barangay Mabuhay Portal</h3>
         </div>        
     </header>
 
 
     <!-- NAV BAR -->
     <nav>
-        <a href="#" class="logo">Brand</a>
-        <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
+        <div class="navbar_container">
+            <a href="#" class="logo">Brand</a>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#about_section">About</a>
+                <a href="#services_section">Services</a>
+                <a href="#officials_section">Officials</a>
+                <a href="#">Contact</a>
+                <a href="#">News and Announcement</a>
+                <a href="#">Login</a>
+            </div>
+        </div>
+        
     </nav>
 
+        
+            <div class="home_container">
+                <div class="home_layout">
+                    <section>
+                        <h1>Welcome to Homepage</h1>
+                    </section>
+                </div>                
+            </div>
+        
 
 
+        <main>
+            <!-- Main Section -->
+             <div class="content">
+                <section>
+                    <article>
+                        <h2>Article 1</h2>
+                        <p>This is a sample article. It represents content within a section, such as a blog post or news item.</p>
+                    </article>
 
-            <main>
-        <!-- Main Section -->
-        <section>
-            <article>
-            <h2>Article 1</h2>
-            <p>This is a sample article. It represents content within a section, such as a blog post or news item.</p>
-            </article>
+                    <article>
+                        <h2>Article 2</h2>
+                        <p>Another article example. Articles are typically independent pieces of content that can stand alone.</p>
+                    </article>
+                </section>
 
-            <article>
-            <h2>Article 2</h2>
-            <p>Another article example. Articles are typically independent pieces of content that can stand alone.</p>
-            </article>
-        </section>
+                <section id="about_section">
+                    <div class="about_container">                
+                        <article>
+                            <h2>About Us</h2>
+                            <p>Another paragraph example. The quick brown fox jumps over a lazy dog.</p>
+                        </article>
+                    </div>                    
+                </section>
 
-        <!-- Sidebar -->
-        <aside>
-            <h3>Related Links</h3>
-            <ul>
-            <li><a href="#">Link One</a></li>
-            <li><a href="#">Link Two</a></li>
-            <li><a href="#">Link Three</a></li>
-            </ul>
-        </aside>
+                <section id="services_section">
+                    <div class="services_container">
+                        <article>
+                            <h2>Services</h2>                            
+                        </article>
+                    </div>
+                </section>
+
+                <section id="officials_section">
+                    <div class="officials_container">
+                        <article>
+                            <h2>Officials</h2>                            
+                        </article>
+                    </div>
+                </section>
+             </div>
+            
+
+            <!-- Sidebar -->
+            <aside>
+                <h3>Related Links</h3>
+                <ul>
+                <li><a href="#">Link One</a></li>
+                <li><a href="#">Link Two</a></li>
+                <li><a href="#">Link Three</a></li>
+                </ul>
+            </aside>
         </main>
 
 
@@ -173,7 +240,7 @@
     <!-- Include Font Awesome CDN for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-    <footer style="background-color: #f8f8f8; color: #555; font-family: Arial, sans-serif; font-size: 14px; padding: 40px 0;">
+    <footer style="background-color: #003a6b; color: #ffffff; font-family: Arial, sans-serif; font-size: 14px; padding: 40px 0;">
     <div style="display: flex; justify-content: space-around; flex-wrap: wrap; max-width: 900px; margin: 0 auto;">
 
         <!-- About Section -->
