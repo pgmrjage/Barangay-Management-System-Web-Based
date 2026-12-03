@@ -570,7 +570,7 @@ footer {
 
         <h2>System Login</h2>
 
-        <form action="admin_homepage.php" method="POST">    <!--REPLACE THE ACTION TO SPECIFIC PHP TO REDIRECT IT-->
+        <form action="user_dashboard.php" method="POST">    <!--REPLACE THE ACTION TO SPECIFIC PHP TO REDIRECT IT-->
 
             <div class="form-group">
                 <label>Username</label>
