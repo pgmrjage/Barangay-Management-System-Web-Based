@@ -328,6 +328,72 @@ footer {
         padding: 20px;
     }
 }
+
+
+
+
+
+
+
+/* LOGIN MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(11, 41, 70, 0.65);
+    z-index: 1000;
+    backdrop-filter: blur(3px);
+}
+
+.modal-content {
+    background: #fff;
+    width: 400px;
+    max-width: 90%;
+    margin: 8% auto;
+    padding: 35px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #123b63;
+    color: white;
+    cursor: pointer;
+}
+
+
+
 </style>
 </head>
 
@@ -353,7 +419,7 @@ footer {
             <a href="#services_section">Services</a>
             <a href="#officials_section">Officials</a>
             <a href="#news_section">News</a>
-            <a href="#" class="login">Login</a>
+            <a href="#" class="login" id="navLogin">Login</a>
         </div>
 
     </div>
@@ -492,6 +558,87 @@ footer {
     <div class="footer_bottom">
         &copy; 2026 Barangay Mabuhay. All rights reserved.
     </div>
+
+
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>System Login</h2>
+
+        <form action="admin_homepage.php" method="POST">    <!--REPLACE THE ACTION TO SPECIFIC PHP TO REDIRECT IT-->
+
+            <div class="form-group">
+                <label>Username</label>
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="login-btn">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+
+    <script>
+
+const navLogin = document.getElementById("navLogin");
+const modal = document.getElementById("loginModal");
+const closeBtn = document.querySelector(".close");
+
+// OPEN MODAL
+navLogin.addEventListener("click", function(e) {
+    e.preventDefault();
+    modal.style.display = "block";
+});
+
+// CLOSE MODAL
+closeBtn.addEventListener("click", function() {
+    modal.style.display = "none";
+});
+
+// CLOSE WHEN CLICKING OUTSIDE
+window.addEventListener("click", function(e) {
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+});
+
+// CLOSE USING ESCAPE
+window.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        modal.style.display = "none";
+    }
+});
+
+
+    </script>
+
 
 </footer>
 
